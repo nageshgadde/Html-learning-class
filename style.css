@@ -1,0 +1,39 @@
+.time{
+    color:red;
+    text-align:center;
+    font-size: large;
+}
+.glass{
+    color:green;
+    text-align:center;
+    font-size: larger;
+}
+.key{
+   color: darkblue;
+   text-align:center;
+font-size: larger;
+}
+.video{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: medium;
+}
+.bottle{
+    padding-left: 100px;
+}
+.pen{
+text-align: center;
+}
+
+.table{
+    text-align: center;
+    font-size: larger;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    padding: 100px;
+    margin: 100px;
+    background-color: rgba(0, 255, 0, 0.901);
+}
+
